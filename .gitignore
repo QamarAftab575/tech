@@ -1,0 +1,38 @@
+# Composer dependencies
+/vendor/
+
+# Environment files
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cache
+/cache/
+/tmp/
+
+# PHPUnit
+.phpunit.result.cache
+
+# Coverage reports
+coverage/
+coverage.xml
+
+# Node.js (if you add frontend tooling later)
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Composer PHAR
+composer.phar
